@@ -364,6 +364,7 @@ a.card:active { transform: scale(0.98); }
 .team-group .h2 { color: var(--gold); }
 .members { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px 20px; }
 .member .placeholder { aspect-ratio: 225 / 260; margin-bottom: 12px; font-size: 13px; }
+.member__photo { width: 100%; height: auto; aspect-ratio: 225 / 260; object-fit: cover; border-radius: var(--radius); margin-bottom: 12px; background: var(--gray); }
 .member strong { font-family: var(--font-display); font-stretch: 75%; font-weight: 800; text-transform: uppercase; font-size: 20px; color: var(--slate); display: block; line-height: 1.1; }
 .tabs { display: inline-flex; gap: 6px; background: var(--white); padding: 6px; border-radius: var(--radius); }
 .tabs a { padding: 10px 18px; font-size: 13px; font-weight: 900; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border-radius: 2px; }
