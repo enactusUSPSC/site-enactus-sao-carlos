@@ -370,6 +370,8 @@ a.card:active { transform: scale(0.98); }
 .tabs a[aria-current="true"] { background: var(--yellow); color: var(--slate); }
 .advisor { display: flex; gap: 20px; align-items: center; background: var(--gray); border-radius: var(--radius); padding: 24px; }
 .advisor .placeholder { width: 88px; height: 88px; border-radius: 50%; flex: none; font-size: 0; background: var(--white); }
+.advisor__photo { width: 112px; height: 112px; border-radius: 50%; flex: none; object-fit: cover; background: var(--white); }
+@media (max-width: 560px) { .advisor__photo { width: 88px; height: 88px; } }
 
 /* ODS */
 .ods { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
